@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="Css/style.css">
+  <title>Contact — Mekbb Courses</title>
+</head>
+<body>
+  <div class="logo">
+    <h1>Mekbb Courses</h1>
+    <h3>የቴክኖሎጅ ት/ትና መረጃ </h3>
+  </div>
+  <div class="navbar" id="mynavbar">
+    <a href="index.html">HOME</a>
+    <a href="design.html">DESIGN</a>
+    <a href="tutorials.html" class="dropbtn">TUTORIALS <i class="fa fa-caret-down"></i></a>
+    <div class="dropdown-list">
+      <a href="#html">HTML</a>
+      <a href="#css">CSS</a>
+      <a href="#js">JAVASCRIPT</a>
+      <a href="#php">PHP</a>
+      <a href="#mysql">MYSQL</a>
+      <a href="#python">PYTHON</a>
+    </div>
+    <a href="contact.html">CONTACT</a>
+    <a href="about.html">ABOUT</a>
+    <a href="about.html" class="ri">LOGIN</a>
+    <a href="about.html" class="ri">SIGNUP</a>
+    <a href="javascript:void(0);" style="font-size:15px;" class="icon" onclick="myFunction()">&#9776;</a>
+  </div>
+
+  <div class="cont">
+    <h1>Contact <br> <span>Us</span></h1>
+    <p class="para">Questions or feedback? Send us a message and we'll reply as soon as possible.</p>
+
+    <section class="contact-form" style="padding:20px 40px; max-width:700px;">
+      <form action="#" method="post">
+        <div class="form-row">
+          <label>Name</label><br>
+          <input type="text" name="name" style="width:100%; padding:8px;" placeholder="Your name">
+        </div>
+        <div class="form-row">
+          <label>Email</label><br>
+          <input type="email" name="email" style="width:100%; padding:8px;" placeholder="you@example.com">
+        </div>
+        <div class="form-row">
+          <label>Subject</label><br>
+          <input type="text" name="subject" style="width:100%; padding:8px;" placeholder="Message subject">
+        </div>
+        <div class="form-row">
+          <label>Message</label><br>
+          <textarea name="message" rows="6" style="width:100%; padding:8px;" placeholder="Write your message"></textarea>
+        </div>
+        <div class="form-row" style="margin-top:10px;">
+          <button class="learn" type="submit"><a href="#">Send Message</a></button>
+        </div>
+      </form>
+    </section>
+  </div>
+
+  <script>
+  function myFunction() {
+    var x = document.getElementById("mynavbar");
+    if (x.className === "navbar") {
+      x.className += " responsive";
+    } else {
+      x.className = "navbar";
+    }
+  }
+  </script>
+</body>
+</html>

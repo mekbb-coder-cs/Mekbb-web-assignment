@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="Css/style.css">
+  <title>Design — Mekbb Courses</title>
+</head>
+<body>
+  <div class="logo">
+    <h1>Mekbb Courses</h1>
+    <h3>የቴክኖሎጅ ት/ትና መረጃ </h3>
+  </div>
+  <div class="navbar" id="mynavbar">
+    <a href="index.html">HOME</a>
+    <a href="design.html">DESIGN</a>
+    <a href="tutorials.html" class="dropbtn">TUTORIALS <i class="fa fa-caret-down"></i></a>
+    <div class="dropdown-list">
+      <a href="#html">HTML</a>
+      <a href="#css">CSS</a>
+      <a href="#js">JAVASCRIPT</a>
+      <a href="#php">PHP</a>
+      <a href="#mysql">MYSQL</a>
+      <a href="#python">PYTHON</a>
+    </div>
+    <a href="contact.html">CONTACT</a>
+    <a href="about.html">ABOUT</a>
+    <a href="about.html" class="ri">LOGIN</a>
+    <a href="about.html" class="ri">SIGNUP</a>
+    <a href="javascript:void(0);" style="font-size:15px;" class="icon" onclick="myFunction()">&#9776;</a>
+  </div>
+
+  <div class="cont">
+    <h1>Design <br> <span>Courses & Projects</span></h1>
+    <p class="para">Learn modern UI/UX and graphic design fundamentals with hands-on projects and guided lessons.</p>
+
+    <section class="featured">
+      <h2 style="padding-left:40px;">Featured Projects</h2>
+      <div class="grid" style="padding:20px 40px;">
+        <div class="card">
+          <h3>Landing Page Redesign</h3>
+          <p>A walkthrough on hierarchy, spacing and visual hierarchy.</p>
+          <button class="learn"><a href="tutorials.html#html">View</a></button>
+        </div>
+        <div class="card">
+          <h3>Mobile App Mockup</h3>
+          <p>Create a mobile-first UI and prototype interactions.</p>
+          <button class="learn"><a href="tutorials.html#css">View</a></button>
+        </div>
+        <div class="card">
+          <h3>Brand Identity Kit</h3>
+          <p>Design logo, colors and typography for a sample brand.</p>
+          <button class="learn"><a href="tutorials.html#css">View</a></button>
+        </div>
+      </div>
+    </section>
+
+    <button class="learn" style="margin-left:40px;"><a href="tutorials.html">Start Learning</a></button>
+  </div>
+
+  <script>
+  function myFunction() {
+    var x = document.getElementById("mynavbar");
+    if (x.className === "navbar") {
+      x.className += " responsive";
+    } else {
+      x.className = "navbar";
+    }
+  }
+  </script>
+</body>
+</html>

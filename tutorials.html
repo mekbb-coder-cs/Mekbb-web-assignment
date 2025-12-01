@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="Css/style.css">
+  <title>Tutorials — Mekbb Courses</title>
+</head>
+<body>
+  <div class="logo">
+    <h1>Mekbb Courses</h1>
+    <h3>የቴክኖሎጅ ት/ትና መረጃ </h3>
+  </div>
+  <div class="navbar" id="mynavbar">
+    <a href="index.html">HOME</a>
+    <a href="design.html">DESIGN</a>
+    <a href="tutorials.html" class="dropbtn">TUTORIALS <i class="fa fa-caret-down"></i></a>
+    <div class="dropdown-list">
+      <a href="#html">HTML</a>
+      <a href="#css">CSS</a>
+      <a href="#js">JAVASCRIPT</a>
+      <a href="#php">PHP</a>
+      <a href="#mysql">MYSQL</a>
+      <a href="#python">PYTHON</a>
+    </div>
+    <a href="contact.html">CONTACT</a>
+    <a href="about.html">ABOUT</a>
+    <a href="about.html" class="ri">LOGIN</a>
+    <a href="about.html" class="ri">SIGNUP</a>
+    <a href="javascript:void(0);" style="font-size:15px;" class="icon" onclick="myFunction()">&#9776;</a>
+  </div>
+
+  <div class="cont">
+    <h1>Tutorials <br> <span>Choose a track</span></h1>
+    <p class="para">Follow short, practical tutorials — each track contains compact hands-on lessons and projects.</p>
+
+    <section class="tutorial-list" style="padding:20px 40px;">
+        <div class="grid">
+            <div class="card" id="html">
+                <h3>Front-end Development</h3>
+                <p>HTML, CSS and JavaScript fundamentals — semantic markup, layout, responsive design and accessibility.</p>
+                <button class="learn"><a href="#">Start Course</a></button>
+            </div>
+            <div class="card" id="css">
+                <h3>Back-end Essentials</h3>
+                <p>Server-side programming, REST APIs, databases and authentication using PHP/Node and SQL.</p>
+                <button class="learn"><a href="#">Start Course</a></button>
+            </div>
+            <div class="card" id="js">
+                <h3>Graphic Designing Basics</h3>
+                <p>Design principles: color theory, typography, composition and creating UI mockups with Figma/Photoshop.</p>
+                <button class="learn"><a href="#">Start Course</a></button>
+            </div>
+            <div class="card" id="python">
+                <h3>Python Intro</h3>
+                <p>Python fundamentals — variables, control flow, functions, and small automation or data projects.</p>
+                <button class="learn"><a href="#">Start Course</a></button>
+            </div>
+        </div>
+    </section>
+
+    <button class="learn" style="margin-left:40px;"><a href="contact.html">Get Help</a></button>
+  </div>
+
+  <script>
+  function myFunction() {
+    var x = document.getElementById("mynavbar");
+    if (x.className === "navbar") {
+      x.className += " responsive";
+    } else {
+      x.className = "navbar";
+    }
+  }
+  </script>
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="Css/style.css">
+  <title>About — Mekbb Courses</title>
+</head>
+<body>
+  <div class="logo">
+    <h1>Mekbb Courses</h1>
+    <h3>የቴክኖሎጅ ት/ትና መረጃ </h3>
+  </div>
+  <div class="navbar" id="mynavbar">
+    <a href="index.html">HOME</a>
+    <a href="design.html">DESIGN</a>
+    <a href="tutorials.html" class="dropbtn">TUTORIALS <i class="fa fa-caret-down"></i></a>
+    <div class="dropdown-list">
+      <a href="#html">HTML</a>
+      <a href="#css">CSS</a>
+      <a href="#js">JAVASCRIPT</a>
+      <a href="#php">PHP</a>
+      <a href="#mysql">MYSQL</a>
+      <a href="#python">PYTHON</a>
+    </div>
+    <a href="contact.html">CONTACT</a>
+    <a href="about.html">ABOUT</a>
+    <a href="about.html" class="ri">LOGIN</a>
+    <a href="about.html" class="ri">SIGNUP</a>
+    <a href="javascript:void(0);" style="font-size:15px;" class="icon" onclick="myFunction()">&#9776;</a>
+  </div>
+
+  <div class="cont">
+    <h1>Welcome to Mekbb Courses</h1>
+    <p class="para">Practical, project-driven tech tutorials designed to help you learn by doing — build real websites, apps, and tools while developing the skills employers value.</p>
+
+    <section class="about-grid" style="padding:20px 40px;">
+      <h2 style="margin-top:0;">Our Mission</h2>
+      <p class="para">Our mission is to make high-quality, hands-on tech education accessible to everyone. We create short, clear lessons and real-world projects so you can apply what you learn immediately — whether you're starting a new hobby, launching a career, or leveling up at work. Mekbb Courses is built around a supportive community, practical examples, and step-by-step guidance to help learners gain confidence, solve real problems, and turn ideas into finished projects.</p>
+
+      <h2>Team</h2>
+      <div class="grid">
+        <div class="card">
+          <div class="card-header">
+            <h3>Mekbb</h3>
+            <img class="instructor-img" src="https://via.placeholder.com/96" alt="Mekbb">
+          </div>
+          <p>Founder & Lead Instructor — passionate about teaching practical web skills.</p>
+        </div>
+        <div class="card">
+          <div class="card-header">
+            <h3>Filmon</h3>
+            <img class="instructor-img" src="https://via.placeholder.com/96" alt="Filmon">
+          </div>
+          <p>Front-end Instructor</p>
+        </div>
+        <div class="card">
+          <div class="card-header">
+            <h3>Hawelti</h3>
+            <img class="instructor-img" src="https://via.placeholder.com/96" alt="Hawelti">
+          </div>
+          <p>Mobile app development Instructor</p>
+        </div>
+        <div class="card">
+          <div class="card-header">
+            <h3>Merkeb</h3>
+            <img class="instructor-img" src="https://via.placeholder.com/96" alt="Merkeb">
+          </div>
+          <p>Back-end Instructor</p>
+        </div>
+        <div class="card">
+          <div class="card-header">
+            <h3>Asmelash</h3>
+            <img class="instructor-img" src="https://via.placeholder.com/96" alt="Asmelash">
+          </div>
+          <p>Graphic Designing Instructor</p>
+        </div>
+        <div class="card">
+          <div class="card-header">
+            <h3>Haftom</h3>
+            <img class="instructor-img" src="https://via.placeholder.com/96" alt="Haftom">
+          </div>
+          <p>Python development Instructon</p>
+        </div>
+        <div class="card">
+          <div class="card-header">
+            <h3>Community</h3>
+            <img class="instructor-img" src="https://via.placeholder.com/96" alt="Community">
+          </div>
+          <p>Contributors and learners who help improve the tutorials and examples.</p>
+        </div>
+      </div>
+
+      <button class="learn" style="margin-top:20px;"><a href="tutorials.html">Explore Tutorials</a></button>
+    </section>
+  </div>
+
+  <script>
+  function myFunction() {
+    var x = document.getElementById("mynavbar");
+    if (x.className === "navbar") {
+      x.className += " responsive";
+    } else {
+      x.className = "navbar";
+    }
+  }
+  </script>
+</body>
+</html>
